@@ -1,0 +1,74 @@
+*,
+html, body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: tomato;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.wrapper {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.row {
+    display: flex;
+    flex-direction: row;
+}
+
+button {
+    border: none;
+    background-color: lightseagreen;
+    font-size: 24px;
+    padding: 16px;
+    height: 65px;
+    color: #eaeaea;
+    font-weight: 600;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+input {
+    border: none;
+    background-color: #eaeaea;
+    color: #222;
+    padding: 16px;
+    font-size: 24px;
+    margin-top: 10px;
+}
+
+#pertanyaan {
+    font-size: 1.6em;
+    font-weight: 500;
+}
+
+@media screen and (max-width: 480px){
+
+    .row {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        width: 100%;
+    }
+    .row button input {
+        width: 100%;
+        
+    }
+
+}
+
+@media screen and (min-width: 481px){
+    button {
+         margin-left: 10px;
+    }
+    
+}
